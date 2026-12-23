@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated videos
+*.mp4
+*.avi
+*.mov
+
+# Temporary files
+.DS_Store
+Thumbs.db
